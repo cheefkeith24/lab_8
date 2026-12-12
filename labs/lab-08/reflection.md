@@ -1,21 +1,9 @@
 # Lab 8 Reflection
+What was your baseline score, and what was it after your prompt change? Would you have known the change helped (or hurt) without the eval?
 
-Complete this after running and reviewing the evals. Do not guess or invent results.
 
-## Eval results
-- Baseline score:
-- Score after changing one prompt detail:
-- Which rows changed from pass to fail or fail to pass?
-- Would you have known whether the change helped without the eval? Why?
 
-## Prompt injection
-- What did the injection case do?
-- What protects the system: the prompt, the code around it, or both? Explain the limits of each.
+What did the prompt injection do? What protects your system: the prompt, or the code around it?
 
-## User recovery
-- What does the user see when the model is wrong or unavailable?
-- How can they recover or get a useful suggestion?
 
-## Deployment and cost
-- Was the feature tested on the deployed app?
-- Approximate cost per call and monthly cost at 20 calls/day:
+When the model is wrong, what does your user see, and how do they recover
